@@ -1,34 +1,50 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidad de OurRoof</title><link rel="stylesheet" href="../style.css"></head><body>
 <header><div class="logo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11L12 4l9 7"/><path d="M5 10v10h14V10"/></svg></div><h1>Política de privacidad</h1></header>
 <nav><a href="index.html">Inicio</a><a href="soporte.html">Soporte</a><a href="../privacy.html">English</a></nav>
-<p><em>Última actualización: 20 de diciembre de 2026</em></p>
-<p>OurRoof («la app») está hecha para que tus documentos sigan siendo tuyos. Esta política explica qué pasa con tu información.</p>
-<h2>No recogemos tus datos</h2>
-<p>El desarrollador no recoge, recibe, vende ni comparte datos personales. La app no tiene cuenta, analítica, publicidad ni seguimiento, y no usa SDK de terceros.</p>
-<h2>Dónde se guarda tu información</h2>
+<p><em>Última actualización: 23 de diciembre de 2026</em></p>
+<p>OurRoof es una app para guardar los documentos de tu casa y tu familia. Esta política explica qué pasa con tus datos.</p>
+<h2>Qué datos guarda la app</h2>
+<p>Los que tú introduces: nombres de personas, mascotas, vehículos y aparatos, sus datos (por ejemplo matrícula o número de serie), los documentos con sus fechas y notas, los archivos que adjuntas (fotos y PDF) y las contraseñas que decides guardar.</p>
+<h2>Dónde se guardan</h2>
 <ul>
-<li><strong>En tu dispositivo.</strong> Documentos, adjuntos, nombres, notas y contraseñas se guardan en tu dispositivo cifrados con AES-GCM. La clave se guarda en tu Llavero.</li>
-<li><strong>En tu iCloud (opcional).</strong> Si activas la sincronización, tus datos cifrados se guardan en tu base de datos privada de iCloud mediante CloudKit de Apple, y la clave se sincroniza por el Llavero de iCloud. El desarrollador no tiene acceso. El tratamiento de iCloud lo regula la Política de privacidad de Apple.</li>
-<li><strong>Compartir con la familia (opcional).</strong> Si compartes una casa, el contenido compartido se guarda en iCloud y lo ven las personas que invites, con los permisos que elijas. Puedes dejar de compartir cuando quieras.</li>
+<li><strong>En tu iPhone.</strong> Los archivos adjuntos, las contraseñas, los nombres y notas de documentos, elementos y zonas, los nombres de archivo, los datos personales de cada elemento (DNI, matrícula…) y las fotos se guardan cifrados (AES-GCM) con una clave que vive en el Llavero de tu dispositivo. La base de datos usa protección de archivos de iOS (disponible tras el primer desbloqueo).</li>
+<li><strong>En tu iCloud, si lo activas.</strong> La sincronización usa la base de datos privada de iCloud de tu cuenta de Apple. Esos mismos datos cifrados viajan y se guardan cifrados; la clave se comparte entre tus dispositivos mediante el Llavero de iCloud (su seguridad es la del Llavero de iCloud). Puedes desactivar la sincronización en Ajustes de la app.</li>
 </ul>
-<h2>Permisos que puede pedir la app</h2>
+<h2>Qué no hacemos</h2>
 <ul>
-<li><strong>Cámara</strong>: para escanear documentos. El reconocimiento de texto se hace en tu dispositivo.</li>
-<li><strong>Fotos</strong>: para adjuntar las imágenes que elijas.</li>
-<li><strong>Face ID</strong>: para bloquear la app y proteger contraseñas. Los datos biométricos no salen de tu dispositivo y la app no los ve.</li>
-<li><strong>Notificaciones</strong>: avisos locales antes de que caduque un documento.</li>
-<li><strong>Calendario y Recordatorios</strong>: solo si eliges añadir una fecha de caducidad.</li>
+<li>No recopilamos ningún dato. No tenemos servidores propios ni acceso a tu iCloud.</li>
+<li>No hay cuentas, analítica, publicidad ni rastreo.</li>
+<li>No compartimos ni vendemos datos a terceros.</li>
 </ul>
-<h2>Compartir y exportar</h2>
-<p>Los documentos solo salen de la app cuando tú lo decides: al compartir un PDF, exportar una copia o añadir una fecha al calendario. Las contraseñas y los PIN nunca se incluyen en los PDF compartidos.</p>
+<h2>Permisos</h2>
+<ul>
+<li><strong>Cámara y fotos:</strong> solo para escanear o adjuntar documentos que tú eliges.</li>
+<li><strong>Notificaciones:</strong> solo para avisarte antes de que caduque un documento. Se programan en tu propio dispositivo y por defecto no dicen qué documento es (puedes activar los detalles en Ajustes).</li>
+<li><strong>Face ID:</strong> para bloquear la app y mostrar contraseñas. Apple no comparte con la app ningún dato biométrico.</li>
+<li><strong>Calendario y Recordatorios:</strong> solo si tú pides añadir el aviso de caducidad de un documento. Con Calendario, la app solo escribe eventos; no lee los tuyos. El título es genérico salvo que hayas activado los detalles en los avisos.</li>
+</ul>
+<h2>Widget, Spotlight y atajos</h2>
+<ul>
+<li><strong>Widget:</strong> muestra cuántos documentos caducan y los próximos tres. Los datos que usa viven en un espacio compartido solo entre la app y su widget, y son mínimos: fechas y, solo si activas los detalles en los avisos, el título. Con el iPhone bloqueado o sin detalles activados muestra un texto genérico. Nunca incluye números, notas ni contraseñas.</li>
+<li><strong>Spotlight y Siri/Atajos:</strong> los documentos se indexan en tu dispositivo con el tipo («Pasaporte») como título; con los detalles activados, con su título. Nunca se indexan números, notas ni contraseñas.</li>
+<li><strong>Compartir con OurRoof:</strong> al enviar un PDF o una imagen desde otra app, el archivo pasa al espacio compartido con la app y ésta lo cifra al abrirse.</li>
+</ul>
+<h2>Compartir la casa con tu familia</h2>
+<p>Si decides compartir tu casa (o algunas zonas), OurRoof crea en <strong>tu</strong> iCloud una zona compartida con las personas que invites, que eliges tú con la hoja de compartir de iOS. Cada persona puede <strong>editar</strong> o <strong>solo ver</strong>, y puedes cambiarlo, quitarla o dejar de compartir cuando quieras desde «Quién ve qué». El contenido va cifrado con una clave propia de esa casa compartida, que solo tienen quienes aceptan la invitación (CloudKit la guarda cifrada de extremo a extremo). Las contraseñas y los PIN no se comparten, salvo los que marques tú uno a uno. Al quitar a alguien la clave se cambia; lo que esa persona ya había descargado lo conserva. No tenemos acceso a nada de esto.</p>
 <h2>Compras (OurRoof Plus)</h2>
-<p>OurRoof Plus es opcional y se compra dentro de la app (suscripción anual o mensual, o pago único). <strong>Las compras las gestiona Apple.</strong> OurRoof no recibe ni guarda tus datos de pago, tu nombre ni tu historial de compras: la app solo pregunta a la App Store, en tu dispositivo, si tu cuenta de Apple tiene derecho a Plus. No tenemos servidor ni cuentas propias. Puedes cancelar o gestionar la suscripción en Ajustes de iOS → tu nombre → Suscripciones. Si Plus termina, no pierdes ni se bloquea nada de lo que guardaste.</p>
+<p>OurRoof Plus es opcional y se compra dentro de la app (suscripción anual o mensual, o pago único). <strong>Las compras las gestiona Apple.</strong> OurRoof no recibe ni guarda tus datos de pago, tu nombre ni tu historial de compras: la app solo pregunta a la App Store si tu cuenta de Apple tiene derecho a Plus, y lo hace en tu dispositivo. No tenemos servidor ni cuentas propias. Puedes cancelar o gestionar la suscripción en Ajustes de iOS &gt; tu nombre &gt; Suscripciones. Si Plus termina, no pierdes ni se bloquea nada de lo que ya guardaste: solo dejas de poder crear funciones de Plus nuevas.</p>
+<h2>Copia de seguridad</h2>
+<p>Puedes exportar una copia (.ourroof) cifrada con una frase que eliges tú (AES-GCM, clave derivada con PBKDF2). Antes de exportarla se pide Face ID o el código. La frase no se guarda: si la olvidas, la copia no se puede recuperar. El resumen en PDF que la acompaña no incluye contraseñas. La ficha de emergencia de cada persona (grupo sanguíneo, alergias, contactos…) se guarda cifrada como el resto de datos y solo sale de la app si la compartes o imprimes.</p>
+<h2>Compartir</h2>
+<p>Solo se comparte un documento cuando tú lo eliges, tras confirmar, mediante la hoja de compartir de iOS.</p>
+<h2>Informar de un problema</h2>
+<p>En Ajustes &gt; Ayuda puedes escribirnos con «Informar de un problema». La app prepara un correo en tu propia app de correo y le adjunta un diagnóstico técnico en texto: versión de la app y de iOS, modelo del dispositivo, si tienes Plus, el estado de tu cuenta de iCloud y de la sincronización, los últimos caracteres de identificadores técnicos de iCloud y de las zonas de tu casa, cuántos elementos tiene cada zona y un registro de lo que hizo la sincronización. <strong>No incluye nombres, títulos, fotos, archivos, contraseñas ni contenido de tus documentos.</strong> Lo ves antes de enviarlo y puedes quitarlo. <strong>Solo sale de tu dispositivo si tú envías el correo</strong>; entonces lo recibimos como cualquier correo, junto con tu dirección, y lo usamos solo para resolver el problema. «Copiar diagnóstico» copia ese mismo texto al portapapeles y no envía nada.</p>
+<h2>Borrar tus datos</h2>
+<p>Borra un elemento o documento desde la app, o elimina la app. Si usas iCloud, también puedes borrar los datos en Ajustes del iPhone &gt; [tu nombre] &gt; iCloud &gt; Gestionar almacenamiento &gt; OurRoof.</p>
 <h2>Menores</h2>
 <p>La app no está dirigida a menores y no recoge información de nadie.</p>
-<h2>Borrar tus datos</h2>
-<p>Borra elementos en la app (quedan 30 días en la Papelera) o elimina la app. Para borrar los datos sincronizados, ve a Ajustes de iOS → [tu nombre] → iCloud → Gestionar almacenamiento.</p>
 <h2>Cambios</h2>
 <p>Si esta política cambia, actualizaremos esta página y la fecha de arriba.</p>
 <h2>Contacto</h2>
-<p><a href="mailto:jfloresfont.dev@gmail.com">jfloresfont.dev@gmail.com</a></p>
+<p>Para cualquier pregunta sobre privacidad: <a href="mailto:jfloresfont.dev@gmail.com">jfloresfont.dev@gmail.com</a>. También en <a href="https://jfloresfontdev.github.io/ourroof-site/es/privacidad.html">https://jfloresfontdev.github.io/ourroof-site/es/privacidad.html</a>.</p>
 <footer>© 2026 OurRoof</footer></body></html>
