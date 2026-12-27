@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jfloresfontdev.github.io/ourroof-site/sitemap.xml
